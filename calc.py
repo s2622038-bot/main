@@ -63,7 +63,7 @@ class CalculatorApp(ft.Container):
 
     self.width = 680
     self.bgcolor = ft.Colors.BLACK
-    self.border_radius = ft.border_radius.all(20)
+    self.border_radius = 20
     self.padding = 20
 
     # 左側（科学計算3列）＋ 右側（標準電卓4列）＝ 計7列の横向き関数電卓レイアウト
