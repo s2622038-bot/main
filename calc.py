@@ -3,10 +3,11 @@ import flet as ft
 
 
 # ボタンのベースクラス
-class CalcButton(ft.ElevatedButton):
+class CalcButton(ft.Button):
 
   def __init__(self, text, button_clicked, expand=1):
     super().__init__()
+    self.content = text 
     self.text = text
     self.expand = expand
     self.on_click = button_clicked
