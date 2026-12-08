@@ -20,7 +20,7 @@ class DigitButton(CalcButton):
 
   def __init__(self, text, button_clicked, expand=1):
     super().__init__(text, button_clicked, expand)
-    self.bgcolor = ft.Colors.WHITE24
+    self.bgcolor = ft.Colors.WHITE_24
     self.color = ft.Colors.WHITE
 
 
@@ -58,7 +58,7 @@ class CalculatorApp(ft.Container):
     self.reset()
     self.is_rad = False  # False: 度数法(Deg), True: ラジアン(Rad)
 
-    self.mode_text = ft.Text(value="Deg", color=ft.Colors.WHITE54, size=14)
+    self.mode_text = ft.Text(value="Deg", color=ft.Colors.WHITE_54, size=14)
     self.result = ft.Text(value="0", color=ft.Colors.WHITE, size=40)
 
     self.width = 680
