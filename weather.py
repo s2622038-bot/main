@@ -172,7 +172,7 @@ def main(page: ft.Page):
                 weight=ft.FontWeight.BOLD,
             ),
             subtitle=ft.Text("クリックして詳細を展開"),
-            initially_expanded=(idx == 0),  # 最初の地域だけ最初から開いておく
+            expanded=(idx == 0),
             controls=inner_list_tiles,
         )
         detail_tiles.controls.append(
